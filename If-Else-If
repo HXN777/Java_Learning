@@ -1,0 +1,21 @@
+import java.util.*;
+public class If_Else{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Please Enter your age");
+        int a = sc.nextInt();
+        System.out.println("Please Enter your partner's age");
+        int b = sc.nextInt();
+
+        if(a == b){
+            System.out.println("You guys are age fellows");
+        }
+        else if(a < b){
+            System.out.println("You are younger than your partner");
+        }
+        else{
+            System.out.println("You are older than your partner");
+        }
+    }
+}
