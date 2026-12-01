@@ -1,0 +1,18 @@
+import java.util.*;
+public class switchButton{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a button 1, 2 or 3 only");
+        int button = sc.nextInt();
+
+        switch(button){
+            case 1 : System.out.println("Hello");
+            break;
+            case 2 : System.out.println("Bonjour");
+            break;
+            case 3 : System.out.println("Ola");
+            break;
+            default : System.out.println("invalid entry");
+        }
+    }
+}
